@@ -1,14 +1,16 @@
-<p align="center">
-  <img src="assets/moolaski-icon.png" alt="moolaski logo" width="128" height="128">
-</p>
-
-# moolaski
+<h1>
+  <a name="moolaski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/moolaski-compact.jpg">
+    <img src="docs/brand/moolaski.jpg" width="100%" alt="Moolaski — Check the model in Excel.">
+  </picture>
+</h1>
 
 [![skills.sh](https://www.skills.sh/b/looskis/moolaski)](https://www.skills.sh/looskis/moolaski)
 
-**A financial analyst for your AI agent.**
+**Moolaski** gives your agent a financial modelling skill. It clarifies the question, finds or requests the inputs, builds an Excel workbook and checks that the figures reconcile.
 
-Install one skill and your agent works like a good analyst. It pins down the question, finds or asks for the inputs, builds a real Excel model, checks that it ties, and leads with the answer.
+[**See an example**](#see-it-work) · [Deliverables](#what-comes-back) · [Coverage](#what-it-covers-today)
 
 ```bash
 npx skills add looskis/moolaski
